@@ -1,0 +1,10 @@
+{
+    "timestamp": "2026-12-01T12:26:26.522779",
+    "log_file": "app.log",
+    "total_lines": 2000,
+    "log_counts": {
+        "WARN": 1318,
+        "ERROR": 13,
+        "INFO": 669
+    }
+}
