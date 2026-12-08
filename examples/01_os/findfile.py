@@ -34,8 +34,8 @@ def delete_large_size_items():
                     try:
                         dir_size = get_folder_size(dir_path)
                         if dir_size > LIMIT:
-                            shutil.rmtree(dir_path)
-                            shutil.
+                            # shutil.rmtree(dir_path)
+                         
                             print(dir_path)
                     except OSError as e:
                         print(f"Error: {e}")
